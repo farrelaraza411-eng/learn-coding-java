@@ -1,0 +1,24 @@
+package java1;
+import java.util.Scanner;
+
+public class Fibonacci {
+
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System. in);
+        System.out.println("Masukkan jumlah suku : ");
+        int n = in.nextInt();
+
+        System.out.println("Deret Fibonacci: ");
+        for (int i = 0; i < n; i++) {
+            System.out.print(fibonacci(i) + " ");
+        }
+        System.out.println();
+    }
+
+    private static int fibonacci(int n) {
+        if (n <= 1) {
+            return n;
+        }
+        return fibonacci(n - 1) + fibonacci(n-2);
+    }
+}
